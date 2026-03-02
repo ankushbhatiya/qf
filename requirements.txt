@@ -1,0 +1,22 @@
+# QuantFramework Dependencies
+
+# Data handling
+pandas>=2.0.0
+numpy>=1.24.0
+pyarrow>=12.0.0  # For Parquet support
+
+# Financial data and backtesting
+yfinance>=0.2.36
+bt>=0.2.10
+ffn>=0.3.7
+quantstats>=0.0.62
+
+# API Server (FastAPI)
+fastapi>=0.109.0
+uvicorn>=0.27.0
+python-multipart>=0.0.6
+
+# Utilities
+requests>=2.31.0
+tqdm>=4.65.0
+ipython>=8.0.0  # Required for QuantStats HTML reports
